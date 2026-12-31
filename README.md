@@ -1,94 +1,114 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Omkore-09/Omkore-09/main/assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" width="100%" alt="Omkar Kore. I build full-stack apps and AI agents.">
+</picture>
 
-<div align="right">
-  <img src="https://komarev.com/ghpvc/?username=Omkore-09&style=flat-square&color=blue" alt="Profile views" />
-</div>
+<p>
+  <a href="https://omkar-kore-portfolio.vercel.app/"><img src="assets/button-portfolio.svg" height="46" alt="See my portfolio"></a>
+  <a href="https://www.linkedin.com/in/omkarkore09/"><img src="assets/button-linkedin.svg" height="46" alt="LinkedIn"></a>
+  <a href="mailto:omkarkore92@gmail.com"><img src="assets/button-email.svg" height="46" alt="Email me"></a>
+</p>
 
-<div align="center">
+At [Codeest](https://www.codeest.com/) I work on TestGrad, a skill-assessment platform built with Angular, .NET and SQL Server. In my own time I build Android apps, browser games and AI agents. I finished my B.Tech in Computer Science at KIT’s College of Engineering, Kolhapur, in 2026.
 
-# <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Hi+There!+%F0%9F%91%8B;I'm+Omkar+Kore;Full+Stack+Developer;Building+Web+Applications" alt="Typing SVG" />
+## Portfolio
 
-### Full Stack Developer | React • Angular • .NET • Node.js
+<a href="https://omkar-kore-portfolio.vercel.app/"><img src="assets/preview.webp" width="100%" alt="My portfolio: a 3D laptop opens and shows my projects, then the project list"></a>
 
-Building scalable web applications and solving real-world problems through code.
+Ten projects with their real screens, diagrams and code. Open **[omkar-kore-portfolio.vercel.app](https://omkar-kore-portfolio.vercel.app/)** or read **[how it’s built](https://github.com/Omkore-09/omkar-kore-portfolio)**.
 
-[![GitHub](https://img.shields.io/badge/GitHub-Omkore--09-181717?style=for-the-badge&logo=github)](https://github.com/Omkore-09)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/omkarkore09)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:omkarkore92@gmail.com)
+## Projects
 
-</div>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://omkar-kore-portfolio.vercel.app/projects/filekosh"><img src="assets/filekosh.webp" alt="FileKosh on a phone"></a>
+      <h3>FileKosh</h3>
+      <p>30 photo, PDF and document tools for Android that never upload your files.</p>
+      <p><a href="https://play.google.com/store/apps/details?id=com.filekosh.app"><b>Google Play</b></a> &nbsp; <a href="https://filekosh-3ce79.web.app/"><b>Website</b></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://omkar-kore-portfolio.vercel.app/projects/night-release"><img src="assets/night-release.webp" alt="Night Release title screen"></a>
+      <h3>Night Release</h3>
+      <p>A 3D office mystery set in Kolhapur. Play in your browser, alone or with friends.</p>
+      <p><a href="https://night-release.vercel.app/"><b>Play it</b></a> &nbsp; <a href="https://github.com/Omkore-09/night-release"><b>Repository</b></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <a href="https://omkar-kore-portfolio.vercel.app/projects/whiteboard-to-code"><img src="assets/whiteboard-to-code.webp" alt="Whiteboard to Code reading a diagram"></a>
+      <h3>Whiteboard to Code</h3>
+      <p>Photograph a database sketch. An AI agent writes the SQL and tests it before you get it.</p>
+      <p><a href="https://github.com/Omkore-09/Whiteboard-to-Code-agent"><b>Code</b></a></p>
+    </td>
+    <td valign="top">
+      <a href="https://omkar-kore-portfolio.vercel.app/projects/shabdhantar"><img src="assets/shabdhantar.webp" alt="Shabdhantar showing action items"></a>
+      <h3>Shabdhantar</h3>
+      <p>Turns a long video in English or Hinglish into notes you can ask questions about.</p>
+      <p><a href="https://github.com/Omkore-09/Shabdhantar---AI-video-assistant"><b>Code</b></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <a href="https://omkar-kore-portfolio.vercel.app/projects/alumniconnect"><img src="assets/alumniconnect.webp" alt="AlumniConnect home page"></a>
+      <h3>AlumniConnect</h3>
+      <p>One place for KIT’s students, alumni, teachers and admins.</p>
+      <p><a href="https://alumniconnect-lovat.vercel.app/"><b>Open the portal</b></a> &nbsp; <a href="https://github.com/Omkore-09/Alumni-association"><b>Early frontend</b></a></p>
+    </td>
+    <td valign="top">
+      <a href="https://omkar-kore-portfolio.vercel.app/projects/cmd-agent"><img src="assets/cmd-agent.webp" alt="CMD Agent creating a folder"></a>
+      <h3>CMD Agent</h3>
+      <p>Say it in English. It plans, checks the risk, then runs the Windows command.</p>
+      <p><a href="https://github.com/Omkore-09/cmd-agent"><b>Code</b></a></p>
+    </td>
+  </tr>
+</table>
 
----
+## Stack
 
-## 👨‍💻 About Me
+<!-- Add or remove tools by changing the names after i= in both links of a row. -->
 
-- 🎓 B.Tech graduate from KIT College of Engineering, Kolhapur (2026).
-- 💻 Full Stack Developer with experience building web applications.
-- 🚀 Interested in scalable backend systems, modern frontend development and clean architecture.
-- 🛠️ Experienced in React, Angular, Node.js, .NET and SQL.
-- 🌱 Always learning and exploring new technologies.
+**Languages**
 
----
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cs,ts,js,py,java,kotlin,cpp&theme=dark">
+  <img src="https://skillicons.dev/icons?i=cs,ts,js,py,java,kotlin,cpp&theme=light" alt="C#, TypeScript, JavaScript, Python, Java, Kotlin, C++">
+</picture>
+</p>
 
-## 🛠️ Tech Stack
+**Web and mobile**
 
-<div align="center">
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=angular,react,nextjs,threejs,tailwind,bootstrap,html,css&theme=dark">
+  <img src="https://skillicons.dev/icons?i=angular,react,nextjs,threejs,tailwind,bootstrap,html,css&theme=light" alt="Angular, React, Next.js, Three.js, Tailwind CSS, Bootstrap, HTML, CSS">
+</picture>
+</p>
 
-### Frontend
-<img src="https://skillicons.dev/icons?i=react,angular,html,css,typescript,javascript,tailwind,bootstrap" />
+**Backend and data**
 
-### Backend
-<img src="https://skillicons.dev/icons?i=dotnet,nodejs,express,python" />
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=dotnet,fastapi,nodejs,express,spring,postgres,mongodb,mysql,redis,supabase,firebase&theme=dark">
+  <img src="https://skillicons.dev/icons?i=dotnet,fastapi,nodejs,express,spring,postgres,mongodb,mysql,redis,supabase,firebase&theme=light" alt=".NET, FastAPI, Node.js, Express, Spring, PostgreSQL, MongoDB, MySQL, Redis, Supabase, Firebase">
+</picture>
+</p>
 
-### Database & Cloud
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,azure,firebase,docker" />
+**AI, cloud and tools**
 
-### Tools
-<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,figma" />
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=tensorflow,opencv,azure,docker,git,github,postman,vscode,visualstudio,figma&theme=dark">
+  <img src="https://skillicons.dev/icons?i=tensorflow,opencv,azure,docker,git,github,postman,vscode,visualstudio,figma&theme=light" alt="TensorFlow, OpenCV, Azure, Docker, Git, GitHub, Postman, VS Code, Visual Studio, Figma">
+</picture>
+</p>
 
-</div>
+## Contributions
 
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<!-- <img height="180" src="https://github-readme-stats.vercel.app/api?username=Omkore-09&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats" /> -->
-
-<img height="180" src="https://streak-stats.demolab.com?user=Omkore-09&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-
-<!-- <img width="50%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Omkore-09&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" /> -->
-
-</div>
-
----
-
-## 🐍 Contribution Activity
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Omkore-09/Omkore-09/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation" />
-
-</div>
-
----
-
-## 🤝 Connect With Me
-
-<div align="center">
-
-<a href="https://linkedin.com/in/omkarkore09">
-  <img src="https://img.shields.io/badge/LinkedIn-Omkar_Kore-0A66C2?style=for-the-badge&logo=linkedin" />
-</a>
-<a href="mailto:omkarkore92@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-<a href="https://github.com/Omkore-09">
-  <img src="https://img.shields.io/badge/GitHub-Omkore--09-181717?style=for-the-badge&logo=github" />
-</a>
-
-<br/><br/>
-
-<i>Thanks for visiting my profile! ✨</i>
-
-</div>
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Omkore-09/Omkore-09/output/github-contribution-grid-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/Omkore-09/Omkore-09/output/github-contribution-grid-snake.svg" width="100%" alt="A snake eating my GitHub contributions">
+</picture>
+</p>
